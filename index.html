@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>プライバシーポリシー - Lecture Hack</title>
+    <style>
+        :root {
+            --primary-color: #2563eb;
+            --text-color: #1f2937;
+            --bg-color: #f8fafc;
+            --container-bg: #ffffff;
+        }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+            line-height: 1.7;
+            color: var(--text-color);
+            background-color: var(--bg-color);
+            margin: 0;
+            padding: 40px 20px;
+        }
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            background: var(--container-bg);
+            padding: 40px;
+            border-radius: 12px;
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+        }
+        h1 {
+            font-size: 2rem;
+            color: #111827;
+            border-bottom: 3px solid var(--primary-color);
+            padding-bottom: 15px;
+            margin-bottom: 30px;
+        }
+        h2 {
+            font-size: 1.4rem;
+            margin-top: 40px;
+            padding-left: 12px;
+            border-left: 5px solid var(--primary-color);
+            color: #1f2937;
+        }
+        h3 {
+            font-size: 1.1rem;
+            margin-top: 25px;
+            color: #374151;
+        }
+        p, li {
+            margin-bottom: 12px;
+        }
+        ul {
+            padding-left: 20px;
+        }
+        .note {
+            background-color: #eff6ff;
+            padding: 15px;
+            border-radius: 8px;
+            font-size: 0.95rem;
+            border: 1px solid #dbeafe;
+        }
+        .contact-box {
+            background-color: #f3f4f6;
+            padding: 20px;
+            border-radius: 8px;
+            margin-top: 30px;
+        }
+        footer {
+            margin-top: 50px;
+            text-align: right;
+            font-size: 0.9rem;
+            color: #6b7280;
+        }
+        a { color: var(--primary-color); text-decoration: none; }
+        a:hover { text-decoration: underline; }
+        @media (max-width: 600px) {
+            body { padding: 20px 10px; }
+            .container { padding: 25px 20px; }
+            h1 { font-size: 1.6rem; }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>プライバシーポリシー</h1>
+        <p>「あひる」（以下、「当方」）は、スマートフォン向けアプリ「Lecture Hack - AI講義録音＆要約」（以下、「本アプリ」）における、ユーザーの個人情報およびプライバシー情報の取り扱いについて、以下のとおり定めます。</p>
+
+        <h2>1. 取得する情報および利用目的</h2>
+        <p>本アプリは、以下の情報を取得し、記載された目的のために利用します。</p>
+
+        <h3>(1) 音声データ（マイクへのアクセス）</h3>
+        <ul>
+            <li><strong>利用目的:</strong> ユーザーの操作に基づき、音声を録音し、AI（Gemini API）による要約テキストを生成するため。</li>
+            <li><strong>取り扱い:</strong> 録音された音声データは、後述の外部APIへの送信を除き、ユーザー端末内にのみローカル保存されます。当方がサーバー等で直接収集・傍受することはありません。</li>
+        </ul>
+
+        <h3>(2) 端末情報および広告識別子（IDFA / AAID）</h3>
+        <ul>
+            <li><strong>利用目的:</strong> 広告配信および利用状況解析、不正利用防止のため。</li>
+            <li><strong>詳細:</strong> 後述のサードパーティ広告配信サービスにより、匿名化されたIDが自動的に取得される場合があります。</li>
+        </ul>
+
+        <h3>(3) 購入に関する情報（課金アイテム）</h3>
+        <ul>
+            <li><strong>利用目的:</strong> 有料機能（購読・アイテム等）の有効化、購入履歴の確認のため。</li>
+            <li><strong>取り扱い:</strong> 決済処理は Apple Inc. または Google LLC が行います。当方がクレジットカード番号等の決済情報を直接取得・保持することはありません。</li>
+        </ul>
+
+        <h2>2. 第三者サービスおよびAPIの利用</h2>
+        <p>本アプリは、機能提供および広告配信のために以下の第三者サービスを利用します。送信されるデータは各社のプライバシーポリシーに基づき管理されます。</p>
+
+        <h3>AI要約機能（Google Gemini API）</h3>
+        <p>要約生成時、音声データが Google LLC のサーバーに送信されます。</p>
+        <ul>
+            <li><a href="https://policies.google.com/privacy" target="_blank">Google プライバシーポリシー</a></li>
+            <li>※Gemini API（有料版/Enterpriseプラン相当）の規定により、送信データがモデルの学習に利用されることはありません。</li>
+        </ul>
+
+        <h3>広告配信（Google AdMob）</h3>
+        <p>本アプリでは、広告配信のために Google AdMob を利用します。パーソナライズ広告の表示のために、Cookieや端末識別子が利用される場合があります。</p>
+        <ul>
+            <li><a href="https://policies.google.com/technologies/ads" target="_blank">Google 広告ポリシーと規約</a></li>
+        </ul>
+
+        <h2>3. データの保存と削除</h2>
+        <p>本アプリで生成された録音ファイルおよび要約テキストは、原則としてユーザーの端末内に保存されます。アプリをアンインストールすることで、これらのローカルデータは削除されます。ただし、バックアップ機能等でクラウド（iCloud/Google Drive等）に保存されたデータは、各サービスの管理画面より削除を行う必要があります。</p>
+
+        <h2>4. 免責事項（重要）</h2>
+        <div class="note">
+            <p>本アプリの利用にあたり、以下の事項をあらかじめご了承ください。</p>
+            <ul>
+                <li><strong>正確性の非保証:</strong> 生成AIの特性上、要約結果には誤りを含む可能性があります。要約結果の正確性、完全性、有用性について、当方は一切保証いたしません。</li>
+                <li><strong>損害への責任:</strong> 本アプリの利用（要約の誤り、データの消失、端末の不具合等）に起因してユーザーまたは第三者に生じた直接的、間接的、付随的、特別、または結果的な損害について、当方は法令で許容される限り、一切の責任を負わないものとします。</li>
+                <li><strong>サービスの停止:</strong> APIの仕様変更や保守、その他の理由により、予告なく機能の一部または全部を停止する場合があります。</li>
+            </ul>
+        </div>
+
+        <h2>5. プライバシーポリシーの変更</h2>
+        <p>当方は、法令の改正やアプリの機能変更に伴い、本ポリシーを予告なく変更することがあります。変更後のポリシーは、本ページに掲載された時点から効力を生じるものとします。</p>
+
+        <div class="contact-box">
+            <h2>6. お問い合わせ窓口</h2>
+            <p>本ポリシーに関するお問い合わせは、以下の連絡先までお願いいたします。</p>
+            <p>
+                開発者: あひる<br>
+                Email: duck.ahiru.z[アットマーク]gmail.com([アットマーク]は@に書き換えてください)<br>
+                URL: https://x.com/duck_ahiru_Z
+            </p>
+        </div>
+
+        <footer>
+            制定日：2026年4月27日<br>
+            最終改定日：2026年4月27日
+        </footer>
+    </div>
+</body>
+</html>
